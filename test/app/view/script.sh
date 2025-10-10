@@ -2,7 +2,7 @@
 original_file="app_test.dart"
 
 # Create 100 copies
-for i in {1..1000}; do
+for i in {50..100}; do
   cp "$original_file" "app${i}_test.dart"
 done
 
